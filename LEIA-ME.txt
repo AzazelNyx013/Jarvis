@@ -1,0 +1,25 @@
+J.A.R.V.I.S. — projeto Android
+
+Este pacote contém o código-fonte de um protótipo Android e uma automação para gerar o APK na nuvem pelo GitHub Actions.
+
+Como gerar o APK sem instalar Android Studio:
+1. Crie uma conta gratuita no GitHub (se ainda não tiver).
+2. Crie um repositório novo e envie todos os arquivos deste ZIP, incluindo a pasta oculta .github/workflows.
+3. Abra a aba Actions do repositório.
+4. Execute "Gerar APK do JARVIS" (Run workflow), se não iniciar automaticamente.
+5. Quando terminar, abra a execução concluída e baixe o artefato "JARVIS-Android-APK".
+6. No Android, abra o APK baixado e permita a instalação dessa fonte, se o sistema pedir.
+
+O que o protótipo faz:
+- Interface de assistente em português.
+- Texto e reconhecimento de voz pelo serviço de voz disponível no Android.
+- Respostas faladas com Text-to-Speech do aparelho.
+- Hora, data, atalhos para YouTube/Google e pesquisas web.
+- Alguns comandos básicos locais funcionam sem internet.
+
+Limites:
+- Não possui IA geral integrada nem conhecimento ilimitado.
+- Pesquisa abre resultados no navegador; não lê automaticamente páginas.
+- Voz depende dos serviços/idiomas disponíveis no aparelho.
+- Recursos offline são limitados aos comandos implementados.
+- A automação de compilação gera um APK de depuração; não é um app publicado na Play Store.
